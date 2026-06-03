@@ -1,0 +1,1001 @@
+age,income,experience_years,education_level,city_tier,hours_per_week,target
+56,136748,33,PhD,Tier 1,53,1
+46,25287,28,High School,Tier 3,41,0
+32,146593,3,PhD,Tier 2,30,1
+60,54387,16,High School,Tier 1,32,0
+25,28512,34,Bachelor,Tier 3,23,0
+38,21342,12,PhD,Tier 1,41,1
+56,83076,38,PhD,Tier 2,26,1
+36,128872,14,Bachelor,Tier 3,43,1
+40,39216,28,Bachelor,Tier 2,23,0
+28,137512,28,Bachelor,Tier 3,47,1
+28,136682,10,PhD,Tier 3,34,1
+41,113070,31,Master,Tier 3,20,1
+53,99767,1,Master,Tier 3,22,1
+57,117829,13,Master,Tier 3,33,1
+41,46614,19,PhD,Tier 1,57,1
+20,56258,21,Bachelor,Tier 3,20,0
+39,113789,10,PhD,Tier 3,57,1
+19,62078,26,Bachelor,Tier 1,57,0
+41,126288,2,PhD,Tier 1,40,1
+61,103524,16,PhD,Tier 1,48,1
+47,116573,27,Bachelor,Tier 1,24,1
+55,32219,28,Master,Tier 1,29,1
+19,20235,20,Bachelor,Tier 1,47,0
+38,62929,15,High School,Tier 3,40,0
+50,147309,36,High School,Tier 3,26,1
+29,87444,19,Bachelor,Tier 2,22,1
+39,28567,5,PhD,Tier 3,39,0
+61,121834,18,High School,Tier 3,38,1
+42,90792,4,High School,Tier 1,54,0
+44,85441,2,PhD,Tier 1,23,1
+59,104555,0,PhD,Tier 3,24,1
+45,93698,37,Master,Tier 2,20,1
+33,144450,14,PhD,Tier 1,23,1
+32,137248,33,Bachelor,Tier 3,31,1
+64,25415,34,Bachelor,Tier 3,46,0
+61,56159,24,Master,Tier 2,42,1
+20,63925,23,High School,Tier 2,44,0
+54,146523,11,High School,Tier 1,40,1
+24,25951,17,PhD,Tier 2,43,1
+38,107388,14,Bachelor,Tier 3,44,1
+26,28007,15,High School,Tier 3,51,0
+56,146730,26,Master,Tier 2,51,1
+35,61832,7,Master,Tier 2,24,0
+21,78596,24,Bachelor,Tier 2,55,1
+42,141101,16,Master,Tier 2,58,1
+31,50523,28,Master,Tier 1,35,1
+26,108861,7,Bachelor,Tier 2,52,0
+43,144194,14,PhD,Tier 1,40,1
+19,106740,26,PhD,Tier 3,28,1
+37,35524,6,Master,Tier 2,25,0
+45,149028,2,PhD,Tier 1,54,1
+64,39282,28,PhD,Tier 2,58,1
+24,43930,23,Master,Tier 3,41,1
+61,20077,2,PhD,Tier 3,24,0
+25,125881,19,Master,Tier 3,42,1
+64,145501,14,High School,Tier 2,36,1
+52,40611,24,Bachelor,Tier 2,31,0
+31,36984,29,Bachelor,Tier 1,42,0
+34,34060,13,PhD,Tier 3,35,1
+53,102985,6,PhD,Tier 2,22,1
+57,104056,16,PhD,Tier 3,49,1
+21,145329,19,Bachelor,Tier 3,41,1
+19,63303,35,High School,Tier 1,28,0
+23,79207,8,High School,Tier 1,48,0
+59,95046,37,Bachelor,Tier 1,56,1
+21,49287,21,High School,Tier 1,42,0
+46,113709,1,Bachelor,Tier 3,32,0
+35,59711,23,High School,Tier 1,51,0
+43,31954,7,Master,Tier 1,42,0
+61,93340,10,Master,Tier 1,36,1
+51,92101,12,Bachelor,Tier 1,59,1
+27,91520,16,High School,Tier 3,40,1
+53,107062,7,PhD,Tier 1,21,1
+31,122974,20,High School,Tier 3,56,1
+48,38574,17,Master,Tier 2,25,1
+32,29184,29,Master,Tier 3,37,1
+25,39096,17,High School,Tier 3,49,0
+31,87728,30,High School,Tier 1,41,1
+40,54016,37,PhD,Tier 2,52,1
+57,31246,31,PhD,Tier 2,49,1
+38,65558,10,High School,Tier 2,36,0
+33,138721,24,High School,Tier 2,51,1
+62,38381,32,High School,Tier 3,33,0
+35,147796,37,High School,Tier 2,29,1
+64,56455,7,Bachelor,Tier 3,55,0
+41,112263,10,High School,Tier 3,53,0
+43,24018,21,PhD,Tier 3,28,1
+42,31302,23,Master,Tier 2,47,1
+62,87506,16,Bachelor,Tier 1,30,1
+58,61157,11,High School,Tier 1,33,0
+46,74917,31,Master,Tier 2,58,1
+32,112738,14,Bachelor,Tier 1,38,1
+62,116646,15,Master,Tier 1,34,1
+18,103122,21,High School,Tier 3,47,1
+42,44519,27,High School,Tier 3,43,0
+24,116809,19,PhD,Tier 2,27,1
+26,107487,32,High School,Tier 2,28,1
+41,76819,9,High School,Tier 1,52,0
+18,100910,39,Bachelor,Tier 3,52,1
+61,140430,31,PhD,Tier 2,38,1
+25,91324,32,Bachelor,Tier 2,22,1
+41,25408,1,Master,Tier 2,29,0
+28,79379,32,High School,Tier 2,59,1
+34,45053,32,Master,Tier 2,20,1
+25,29446,12,Bachelor,Tier 2,48,0
+52,20922,29,High School,Tier 1,53,0
+52,118723,32,High School,Tier 3,32,1
+50,71356,12,Bachelor,Tier 3,20,1
+22,30789,25,Bachelor,Tier 2,53,0
+59,117720,21,Bachelor,Tier 3,48,1
+56,86656,38,Bachelor,Tier 3,32,1
+58,64028,1,Bachelor,Tier 3,48,0
+45,84484,37,High School,Tier 2,58,1
+24,52154,38,Bachelor,Tier 2,43,0
+26,102870,25,High School,Tier 3,45,1
+25,22336,14,High School,Tier 3,36,0
+29,123677,33,Bachelor,Tier 2,26,1
+51,87779,39,Bachelor,Tier 1,32,1
+50,39029,10,PhD,Tier 3,24,0
+40,79201,2,High School,Tier 1,45,0
+41,52265,5,Bachelor,Tier 3,22,0
+54,122916,8,Bachelor,Tier 1,26,0
+52,132250,5,Bachelor,Tier 1,58,0
+61,136553,8,PhD,Tier 1,20,1
+57,63872,38,PhD,Tier 2,36,1
+39,66197,30,Master,Tier 1,44,1
+44,145733,31,High School,Tier 1,22,1
+52,75180,11,Master,Tier 1,34,1
+18,43710,7,Bachelor,Tier 3,48,0
+52,49486,7,PhD,Tier 1,51,0
+54,91907,27,PhD,Tier 3,45,1
+64,148876,19,Master,Tier 1,35,1
+31,91895,6,PhD,Tier 1,44,1
+20,84435,10,Bachelor,Tier 2,47,0
+18,60631,19,PhD,Tier 3,28,1
+22,149038,15,Master,Tier 1,20,1
+43,121532,3,Bachelor,Tier 3,48,0
+31,40103,5,Master,Tier 3,41,0
+56,84772,21,PhD,Tier 2,35,1
+44,146108,25,Master,Tier 2,26,1
+26,34382,2,Master,Tier 2,33,0
+32,104291,13,High School,Tier 2,48,1
+32,121195,10,PhD,Tier 2,38,1
+43,23756,17,PhD,Tier 2,38,1
+59,40609,11,Master,Tier 2,21,1
+30,134074,22,High School,Tier 2,34,1
+49,36478,11,PhD,Tier 1,22,1
+56,120978,12,Bachelor,Tier 3,30,1
+49,59666,24,Master,Tier 2,49,1
+21,95683,18,PhD,Tier 2,59,1
+47,119097,35,Bachelor,Tier 3,37,1
+54,144714,7,PhD,Tier 1,21,1
+40,120420,28,Bachelor,Tier 3,51,1
+56,91315,31,Master,Tier 3,27,1
+62,97834,17,PhD,Tier 2,41,1
+32,146205,5,PhD,Tier 3,25,1
+60,34153,17,High School,Tier 3,31,0
+46,129415,18,Master,Tier 2,59,1
+53,96325,21,Bachelor,Tier 2,55,1
+30,129701,36,PhD,Tier 2,34,1
+49,32999,31,PhD,Tier 2,47,1
+24,75318,2,Bachelor,Tier 3,37,0
+39,20814,27,Master,Tier 3,21,1
+45,135033,9,High School,Tier 1,32,0
+19,96077,34,High School,Tier 1,34,1
+59,110474,28,PhD,Tier 3,39,1
+62,22443,14,Bachelor,Tier 1,48,0
+23,95993,32,PhD,Tier 3,48,1
+45,95916,6,Bachelor,Tier 1,22,0
+45,93319,11,High School,Tier 2,38,1
+61,145885,29,Master,Tier 1,22,1
+61,129777,20,Bachelor,Tier 2,33,1
+37,37368,30,High School,Tier 2,59,0
+47,35328,23,PhD,Tier 2,23,1
+28,76942,19,Bachelor,Tier 2,30,1
+45,111751,36,Master,Tier 1,50,1
+42,119131,3,PhD,Tier 3,51,1
+56,47306,27,PhD,Tier 2,46,1
+50,105451,19,High School,Tier 1,49,1
+18,59915,23,Bachelor,Tier 2,21,0
+44,57219,31,PhD,Tier 1,28,1
+30,100879,35,Master,Tier 1,47,1
+58,131939,33,Bachelor,Tier 1,50,1
+20,84644,35,Master,Tier 3,53,1
+56,80279,1,PhD,Tier 1,34,1
+23,73028,14,Master,Tier 1,44,1
+25,124263,33,High School,Tier 3,55,1
+44,20126,35,Master,Tier 3,27,1
+26,72329,5,Bachelor,Tier 1,28,0
+54,47632,38,Master,Tier 3,56,1
+50,127099,11,Master,Tier 2,58,1
+59,85310,2,High School,Tier 2,51,0
+61,129945,17,Master,Tier 3,36,1
+41,75176,39,Master,Tier 3,54,1
+32,139797,20,PhD,Tier 1,56,1
+49,106066,14,PhD,Tier 3,38,1
+49,125500,32,Bachelor,Tier 1,48,1
+41,146413,34,PhD,Tier 2,26,1
+58,64327,25,PhD,Tier 3,47,1
+29,88904,7,PhD,Tier 1,28,1
+56,23797,35,PhD,Tier 1,47,1
+19,67882,29,High School,Tier 2,25,0
+20,33718,22,PhD,Tier 3,48,1
+54,54560,13,High School,Tier 2,36,0
+34,96589,13,High School,Tier 1,35,1
+19,42116,1,PhD,Tier 1,42,0
+19,56244,36,Master,Tier 3,50,1
+45,121721,4,High School,Tier 1,22,0
+40,21645,37,Master,Tier 3,40,1
+54,67523,13,Master,Tier 2,45,1
+49,144085,38,PhD,Tier 3,55,1
+50,137718,24,Bachelor,Tier 3,56,1
+18,39256,19,PhD,Tier 1,41,1
+36,121376,1,Bachelor,Tier 1,31,0
+19,120158,38,Bachelor,Tier 3,32,1
+61,73173,5,PhD,Tier 1,30,1
+43,57430,16,PhD,Tier 1,35,1
+49,59282,24,Bachelor,Tier 1,27,0
+23,139719,27,PhD,Tier 3,59,1
+49,83374,1,Bachelor,Tier 1,59,0
+21,88244,34,Master,Tier 3,21,1
+28,31694,36,PhD,Tier 1,49,1
+34,76264,4,Master,Tier 2,49,1
+55,95060,0,High School,Tier 1,31,0
+41,117416,39,Master,Tier 1,29,1
+22,77545,11,Master,Tier 3,30,1
+51,138195,35,Bachelor,Tier 3,34,1
+23,59224,22,Master,Tier 1,35,1
+39,122516,30,PhD,Tier 2,36,1
+28,117945,10,Bachelor,Tier 1,45,0
+33,33224,9,High School,Tier 1,21,0
+50,60738,2,PhD,Tier 2,31,0
+26,45150,13,High School,Tier 3,45,0
+23,83731,15,Master,Tier 1,42,1
+33,69688,9,PhD,Tier 3,37,0
+46,119929,28,PhD,Tier 3,51,1
+20,128618,9,High School,Tier 2,57,0
+37,93509,11,PhD,Tier 2,22,1
+53,28577,29,PhD,Tier 3,57,1
+36,28070,0,PhD,Tier 1,22,0
+43,146161,4,Master,Tier 3,49,1
+20,28666,19,High School,Tier 1,20,0
+36,77761,7,PhD,Tier 1,49,1
+37,141178,11,Bachelor,Tier 2,51,1
+49,56368,0,Bachelor,Tier 1,47,0
+24,26783,19,Bachelor,Tier 1,40,0
+58,131530,27,Bachelor,Tier 3,32,1
+50,61914,36,Master,Tier 2,46,1
+57,90507,36,PhD,Tier 1,55,1
+56,147738,11,High School,Tier 1,26,1
+35,99026,36,PhD,Tier 2,41,1
+57,135893,27,Master,Tier 3,29,1
+18,131255,14,Bachelor,Tier 2,58,1
+28,130616,5,Master,Tier 2,34,1
+45,87526,19,PhD,Tier 1,34,1
+42,90835,13,High School,Tier 1,23,1
+40,65765,1,Master,Tier 3,51,0
+48,39956,8,High School,Tier 1,42,0
+47,107895,36,Master,Tier 1,25,1
+59,66240,19,High School,Tier 2,43,0
+52,141008,25,High School,Tier 1,39,1
+24,57148,28,Bachelor,Tier 3,56,0
+33,114270,0,High School,Tier 2,39,0
+43,147978,34,Bachelor,Tier 3,31,1
+19,24757,5,PhD,Tier 2,52,0
+18,39097,36,PhD,Tier 1,47,1
+29,30395,4,Bachelor,Tier 2,27,0
+22,36241,32,Bachelor,Tier 2,20,0
+54,123892,13,Master,Tier 1,56,1
+49,47696,11,Master,Tier 1,41,1
+26,135654,19,Master,Tier 3,25,1
+58,90480,23,PhD,Tier 3,40,1
+52,66163,33,Master,Tier 1,51,1
+36,39816,24,High School,Tier 1,54,0
+33,69840,28,High School,Tier 1,34,0
+20,122547,38,Master,Tier 2,24,1
+37,72853,30,High School,Tier 2,25,1
+41,44917,22,PhD,Tier 2,44,1
+50,116731,37,High School,Tier 1,59,1
+41,41566,19,PhD,Tier 3,48,1
+28,95452,22,Bachelor,Tier 1,26,1
+25,82823,15,Bachelor,Tier 2,59,1
+53,141392,7,Bachelor,Tier 2,32,0
+55,40806,20,Bachelor,Tier 1,57,0
+57,95520,0,High School,Tier 1,37,0
+37,21759,7,Master,Tier 2,21,0
+52,146092,28,High School,Tier 2,27,1
+42,61949,31,PhD,Tier 2,30,1
+52,112374,37,High School,Tier 1,52,1
+42,22482,4,High School,Tier 2,57,0
+46,44442,21,PhD,Tier 2,46,1
+35,53719,33,Bachelor,Tier 3,39,0
+63,78066,0,Bachelor,Tier 1,31,0
+35,113501,25,Bachelor,Tier 3,50,1
+19,22079,9,Master,Tier 3,46,0
+52,22717,29,PhD,Tier 2,51,1
+33,79676,17,PhD,Tier 1,29,1
+58,47952,16,High School,Tier 2,22,0
+53,106444,25,Master,Tier 1,46,1
+50,62460,7,Bachelor,Tier 3,54,0
+21,110397,39,Master,Tier 1,50,1
+50,92847,11,PhD,Tier 2,34,1
+31,113607,26,PhD,Tier 2,35,1
+38,109106,7,High School,Tier 2,32,0
+37,38449,24,High School,Tier 1,54,0
+25,53536,3,PhD,Tier 3,30,0
+24,84077,32,Bachelor,Tier 3,40,1
+20,58258,0,Bachelor,Tier 1,30,0
+34,68302,18,Master,Tier 2,49,1
+50,145937,30,PhD,Tier 3,54,1
+29,48865,15,PhD,Tier 2,41,1
+39,26645,13,Bachelor,Tier 1,57,0
+39,139771,4,Bachelor,Tier 2,50,0
+63,58000,25,PhD,Tier 3,33,1
+47,46737,27,High School,Tier 3,43,0
+55,31485,1,PhD,Tier 2,51,0
+55,58565,5,PhD,Tier 1,55,0
+62,45522,8,Bachelor,Tier 2,51,0
+25,139614,32,Bachelor,Tier 1,34,1
+44,85155,24,High School,Tier 2,54,1
+44,75168,12,High School,Tier 3,22,1
+51,72487,8,Master,Tier 1,35,1
+38,149948,12,PhD,Tier 1,24,1
+47,32342,30,Bachelor,Tier 1,40,0
+50,60806,10,High School,Tier 3,29,0
+45,68770,3,Master,Tier 2,38,0
+64,98623,33,Master,Tier 3,44,1
+50,123177,37,Bachelor,Tier 1,23,1
+22,119785,3,Bachelor,Tier 2,48,0
+36,95629,37,Master,Tier 3,38,1
+21,140993,18,High School,Tier 1,21,1
+52,72603,5,Master,Tier 1,29,1
+34,146944,33,PhD,Tier 3,44,1
+61,132726,17,PhD,Tier 3,39,1
+45,101974,12,Bachelor,Tier 3,38,1
+47,125947,22,High School,Tier 1,42,1
+46,46399,18,High School,Tier 3,43,0
+63,148177,10,PhD,Tier 1,30,1
+23,105382,0,Master,Tier 3,53,1
+52,101244,23,Bachelor,Tier 1,47,1
+58,129575,6,Master,Tier 1,24,1
+54,135520,24,Master,Tier 2,24,1
+41,130904,20,Master,Tier 3,40,1
+46,96534,14,High School,Tier 3,31,1
+63,75106,0,PhD,Tier 1,23,1
+48,132599,11,High School,Tier 1,39,1
+52,50678,6,PhD,Tier 1,57,0
+50,96218,14,Bachelor,Tier 2,44,1
+38,83230,20,Bachelor,Tier 2,33,1
+49,134684,18,Master,Tier 1,30,1
+40,94055,28,PhD,Tier 3,51,1
+50,76373,24,PhD,Tier 3,30,1
+20,51480,32,PhD,Tier 2,37,1
+35,105230,31,Master,Tier 2,46,1
+42,88836,34,Master,Tier 1,37,1
+59,92258,37,Bachelor,Tier 3,42,1
+48,59986,25,High School,Tier 1,30,0
+20,44160,10,PhD,Tier 2,40,0
+57,105595,34,PhD,Tier 3,24,1
+63,121358,7,High School,Tier 3,42,0
+41,99111,13,PhD,Tier 2,44,1
+49,84929,9,Master,Tier 1,29,1
+64,93506,1,Master,Tier 1,41,1
+39,54911,8,PhD,Tier 3,38,0
+40,107127,2,Master,Tier 2,20,1
+19,51821,20,Master,Tier 3,26,1
+44,95039,25,PhD,Tier 2,23,1
+59,80535,7,Bachelor,Tier 1,20,0
+19,133453,1,High School,Tier 2,34,0
+43,104458,5,Master,Tier 1,59,1
+34,32175,27,Bachelor,Tier 2,31,0
+57,139235,28,Master,Tier 3,41,1
+50,74771,25,Master,Tier 1,41,1
+26,126660,24,High School,Tier 3,36,1
+60,147157,11,Master,Tier 3,48,1
+56,141300,4,High School,Tier 1,33,0
+46,106925,33,High School,Tier 1,39,1
+59,133374,36,High School,Tier 3,52,1
+43,86358,14,Bachelor,Tier 3,34,1
+52,37327,35,PhD,Tier 3,31,1
+42,67057,14,Bachelor,Tier 3,59,0
+41,26150,22,PhD,Tier 1,39,1
+30,24425,5,PhD,Tier 1,49,0
+24,143654,20,High School,Tier 3,57,1
+53,36032,22,Master,Tier 2,22,1
+62,22198,15,High School,Tier 2,47,0
+37,80500,14,Master,Tier 1,45,1
+18,73394,24,PhD,Tier 3,49,1
+25,40079,35,High School,Tier 3,32,0
+63,56220,10,Master,Tier 1,32,0
+33,61874,14,Bachelor,Tier 2,21,0
+31,33859,3,Master,Tier 2,56,0
+29,70460,20,High School,Tier 2,57,1
+40,51419,12,Bachelor,Tier 1,21,0
+32,138865,21,Master,Tier 2,55,1
+45,28705,18,Master,Tier 1,45,1
+51,62880,33,Master,Tier 1,30,1
+19,149838,13,Master,Tier 3,27,1
+49,43236,3,Master,Tier 2,59,0
+40,107955,26,Bachelor,Tier 1,41,1
+39,105514,28,PhD,Tier 2,39,1
+42,123145,27,Bachelor,Tier 2,27,1
+39,35358,34,Bachelor,Tier 3,48,0
+39,119713,7,Bachelor,Tier 2,59,0
+59,114914,15,PhD,Tier 3,45,1
+23,122870,35,High School,Tier 1,49,1
+32,96918,29,PhD,Tier 2,36,1
+60,139179,17,Bachelor,Tier 1,39,1
+54,136243,1,Master,Tier 2,35,1
+50,34596,12,Master,Tier 1,26,1
+25,53572,3,Bachelor,Tier 2,35,0
+61,98757,25,Master,Tier 2,46,1
+61,21279,24,Bachelor,Tier 2,42,0
+22,83197,29,Master,Tier 2,43,1
+56,131496,10,PhD,Tier 2,28,1
+21,82516,6,High School,Tier 2,54,0
+23,27083,30,High School,Tier 2,39,0
+62,140674,9,PhD,Tier 2,56,1
+49,140307,38,PhD,Tier 2,36,1
+47,146457,12,Bachelor,Tier 1,50,1
+64,129397,30,Bachelor,Tier 3,27,1
+52,37771,6,Bachelor,Tier 2,34,0
+57,49975,35,Master,Tier 3,50,1
+33,65648,19,Bachelor,Tier 2,49,0
+30,145641,3,PhD,Tier 2,39,1
+59,68285,6,High School,Tier 1,58,0
+47,39063,0,Master,Tier 1,31,0
+36,87642,12,Bachelor,Tier 3,36,1
+34,110093,21,Master,Tier 1,49,1
+36,134390,20,Master,Tier 1,48,1
+45,106143,21,Bachelor,Tier 3,38,1
+43,57599,27,Master,Tier 1,30,1
+54,71920,8,High School,Tier 2,53,0
+43,48529,25,PhD,Tier 3,26,1
+40,55954,8,PhD,Tier 3,53,0
+26,47856,14,High School,Tier 2,39,0
+29,22573,9,Master,Tier 1,57,0
+18,98344,23,Bachelor,Tier 3,43,1
+18,55367,7,Master,Tier 3,29,0
+64,122337,23,High School,Tier 2,51,1
+51,126732,15,Master,Tier 2,34,1
+49,119608,25,PhD,Tier 1,56,1
+42,80774,26,Master,Tier 3,39,1
+57,43752,36,High School,Tier 1,22,0
+62,75029,3,PhD,Tier 1,56,1
+18,37685,23,Master,Tier 2,59,1
+33,71693,18,Master,Tier 3,27,1
+56,136739,35,PhD,Tier 3,59,1
+22,75961,38,Bachelor,Tier 3,42,1
+39,126937,9,PhD,Tier 2,59,1
+46,144956,24,Bachelor,Tier 2,30,1
+20,96908,17,High School,Tier 2,27,1
+29,145537,18,High School,Tier 2,48,1
+43,146678,35,PhD,Tier 2,49,1
+33,94532,9,PhD,Tier 3,29,1
+54,101994,32,High School,Tier 1,58,1
+39,76133,4,Bachelor,Tier 3,47,0
+46,117425,34,High School,Tier 1,55,1
+31,145055,33,PhD,Tier 2,32,1
+45,81268,32,High School,Tier 1,51,1
+22,112201,20,PhD,Tier 3,55,1
+64,58243,16,PhD,Tier 3,56,1
+47,77384,21,High School,Tier 1,45,1
+63,51653,36,Bachelor,Tier 2,41,0
+22,46657,14,Master,Tier 2,23,1
+29,59952,34,High School,Tier 3,50,0
+33,42180,27,Master,Tier 1,37,1
+43,117432,6,High School,Tier 2,57,0
+43,141829,31,Master,Tier 2,43,1
+38,148377,10,Bachelor,Tier 3,42,0
+56,98411,9,Bachelor,Tier 2,41,0
+53,21622,8,High School,Tier 1,21,0
+50,68756,13,PhD,Tier 3,50,1
+47,60809,12,Master,Tier 3,30,1
+54,36725,24,PhD,Tier 1,47,1
+40,81396,1,PhD,Tier 3,51,1
+27,71226,34,PhD,Tier 2,24,1
+22,126296,6,Bachelor,Tier 2,57,0
+53,101182,20,High School,Tier 1,29,1
+51,102565,17,High School,Tier 2,59,1
+48,49402,2,Bachelor,Tier 1,43,0
+27,24263,38,Bachelor,Tier 1,54,0
+36,143489,10,High School,Tier 2,42,0
+49,116523,38,PhD,Tier 1,36,1
+18,66828,23,Master,Tier 2,20,1
+22,140824,18,Master,Tier 3,50,1
+62,67924,3,Master,Tier 3,50,0
+21,94182,25,PhD,Tier 1,53,1
+33,113065,37,High School,Tier 2,28,1
+41,79052,31,Bachelor,Tier 2,41,1
+33,31664,38,High School,Tier 3,32,0
+19,55737,35,PhD,Tier 3,44,1
+45,121332,39,Bachelor,Tier 2,37,1
+49,109563,36,PhD,Tier 1,31,1
+44,49373,32,Master,Tier 3,59,1
+37,137369,35,Master,Tier 1,36,1
+41,56397,2,PhD,Tier 1,34,0
+29,148575,8,Bachelor,Tier 3,34,0
+52,106145,7,Bachelor,Tier 1,34,0
+50,121371,32,High School,Tier 1,58,1
+50,58709,5,Master,Tier 2,32,0
+60,136074,38,High School,Tier 1,36,1
+54,81120,3,High School,Tier 2,51,0
+29,39250,12,PhD,Tier 3,28,1
+20,41172,1,PhD,Tier 3,59,0
+18,31555,4,High School,Tier 2,39,0
+50,107410,26,Master,Tier 3,45,1
+57,98617,31,PhD,Tier 1,46,1
+27,73276,20,High School,Tier 1,40,1
+60,77492,7,High School,Tier 1,37,0
+61,73002,37,High School,Tier 3,32,1
+46,140103,7,High School,Tier 1,35,0
+30,144938,2,High School,Tier 3,28,0
+29,109599,2,High School,Tier 1,31,0
+48,92355,21,PhD,Tier 2,57,1
+63,111248,5,Master,Tier 3,38,1
+19,44762,1,High School,Tier 3,26,0
+52,31046,22,Bachelor,Tier 1,54,0
+40,116999,1,PhD,Tier 3,37,1
+34,144130,37,PhD,Tier 3,35,1
+43,136021,16,High School,Tier 2,58,1
+25,48769,34,PhD,Tier 2,23,1
+46,73302,33,High School,Tier 1,44,1
+43,43150,22,Master,Tier 2,51,1
+27,88247,29,Master,Tier 1,59,1
+43,24853,7,PhD,Tier 1,32,0
+51,114613,21,PhD,Tier 1,36,1
+58,140900,35,Bachelor,Tier 3,56,1
+24,109399,4,PhD,Tier 2,25,1
+21,41792,12,Bachelor,Tier 1,38,0
+62,79129,28,Master,Tier 2,32,1
+28,126019,30,Master,Tier 1,45,1
+46,94478,15,High School,Tier 2,33,1
+53,133811,29,Master,Tier 2,50,1
+42,134130,15,Bachelor,Tier 1,23,1
+38,87298,11,PhD,Tier 3,58,1
+53,51987,16,High School,Tier 2,27,0
+27,35850,15,Bachelor,Tier 3,44,0
+54,32112,11,PhD,Tier 3,32,1
+26,141789,7,High School,Tier 1,51,0
+41,44058,19,Master,Tier 1,57,1
+52,65420,2,Bachelor,Tier 1,57,0
+52,58890,15,PhD,Tier 2,47,1
+53,86017,29,High School,Tier 1,49,1
+35,67304,22,High School,Tier 1,22,0
+56,52921,27,Master,Tier 2,47,1
+49,125921,39,PhD,Tier 2,22,1
+41,21524,4,Master,Tier 1,53,0
+40,120424,19,Master,Tier 1,35,1
+49,35048,39,PhD,Tier 1,41,1
+54,55111,0,PhD,Tier 1,51,0
+29,57904,29,PhD,Tier 3,57,1
+30,74912,20,Bachelor,Tier 3,27,1
+40,54008,19,PhD,Tier 1,27,1
+42,20060,5,High School,Tier 3,25,0
+52,94666,21,Master,Tier 2,33,1
+58,103559,17,Bachelor,Tier 3,51,1
+47,75337,7,PhD,Tier 3,54,1
+34,130616,38,Bachelor,Tier 1,29,1
+37,33350,31,PhD,Tier 3,22,1
+42,44354,32,Bachelor,Tier 3,31,0
+39,65186,15,Master,Tier 3,50,1
+30,48145,11,Master,Tier 3,48,1
+36,54020,37,High School,Tier 2,24,0
+53,106123,33,High School,Tier 1,44,1
+29,126667,13,PhD,Tier 1,50,1
+58,95186,35,Master,Tier 2,40,1
+36,105469,32,Bachelor,Tier 3,39,1
+29,40581,22,Bachelor,Tier 2,58,0
+26,108929,1,Bachelor,Tier 3,41,0
+24,43051,20,High School,Tier 2,23,0
+45,71474,1,Bachelor,Tier 1,32,0
+31,111748,26,High School,Tier 1,39,1
+48,145995,8,High School,Tier 1,32,0
+36,134618,0,PhD,Tier 3,36,1
+64,89626,10,Bachelor,Tier 3,55,0
+33,26960,2,Bachelor,Tier 2,52,0
+22,55772,22,Master,Tier 2,20,1
+52,41520,25,PhD,Tier 1,34,1
+29,69481,3,Master,Tier 3,32,0
+42,56408,17,PhD,Tier 2,36,1
+38,114006,5,Bachelor,Tier 3,43,0
+53,148496,34,High School,Tier 3,27,1
+40,77134,21,High School,Tier 1,46,1
+33,40491,14,High School,Tier 1,42,0
+56,21341,21,High School,Tier 3,27,0
+62,64623,36,High School,Tier 3,27,0
+59,110327,11,Master,Tier 3,45,1
+56,20338,37,PhD,Tier 3,32,1
+31,91431,17,Bachelor,Tier 1,58,1
+48,32254,34,Master,Tier 2,56,1
+22,71860,29,PhD,Tier 1,47,1
+52,31344,23,High School,Tier 2,44,0
+40,21750,29,PhD,Tier 3,35,1
+46,74756,13,PhD,Tier 2,21,1
+60,87957,5,High School,Tier 1,37,0
+28,125423,2,High School,Tier 1,36,0
+35,78053,15,High School,Tier 3,49,1
+64,90855,6,Bachelor,Tier 1,58,0
+29,35896,13,High School,Tier 3,32,0
+26,75761,8,Bachelor,Tier 1,51,0
+27,82552,14,High School,Tier 1,48,1
+61,140075,20,Bachelor,Tier 3,49,1
+34,97454,34,PhD,Tier 2,37,1
+55,146522,1,Master,Tier 1,32,1
+24,138681,26,PhD,Tier 2,40,1
+63,110600,1,PhD,Tier 1,49,1
+30,142732,34,High School,Tier 1,40,1
+57,132153,17,Bachelor,Tier 1,36,1
+59,142926,13,Master,Tier 1,59,1
+26,47935,19,High School,Tier 2,38,0
+44,57641,17,High School,Tier 2,34,0
+19,49711,9,High School,Tier 1,28,0
+22,90342,24,PhD,Tier 1,29,1
+46,126896,1,Bachelor,Tier 2,50,0
+54,32182,24,Bachelor,Tier 3,42,0
+55,107833,32,Master,Tier 3,49,1
+36,76276,35,Bachelor,Tier 2,52,1
+25,39541,30,Bachelor,Tier 1,28,0
+62,114457,13,High School,Tier 1,20,1
+18,102310,0,High School,Tier 3,54,0
+39,64813,15,PhD,Tier 3,30,1
+34,57198,2,High School,Tier 2,53,0
+24,28820,34,High School,Tier 3,35,0
+42,44070,5,High School,Tier 2,28,0
+62,89768,24,High School,Tier 3,51,1
+21,31122,12,PhD,Tier 3,34,1
+53,100559,33,High School,Tier 3,31,1
+23,93543,7,Master,Tier 1,52,1
+48,103441,20,Master,Tier 1,33,1
+36,61786,33,Master,Tier 1,27,1
+61,114934,3,Master,Tier 3,27,1
+56,119804,24,High School,Tier 2,46,1
+44,26737,14,Master,Tier 2,31,1
+27,56062,3,High School,Tier 2,20,0
+43,74237,11,PhD,Tier 2,59,1
+36,71571,31,Master,Tier 1,30,1
+56,45510,31,Bachelor,Tier 1,58,0
+20,39426,27,Master,Tier 3,50,1
+62,57265,12,Master,Tier 3,36,1
+30,37850,30,High School,Tier 2,52,0
+45,138249,13,Master,Tier 1,51,1
+37,86150,19,Bachelor,Tier 2,48,1
+45,107312,17,High School,Tier 3,40,1
+25,109613,28,High School,Tier 3,40,1
+58,94910,5,PhD,Tier 2,59,1
+56,72375,31,PhD,Tier 3,42,1
+18,141826,28,Master,Tier 2,25,1
+20,55435,1,PhD,Tier 1,41,0
+30,116443,22,PhD,Tier 2,57,1
+45,77132,18,PhD,Tier 1,56,1
+42,98945,30,High School,Tier 1,27,1
+50,102050,4,High School,Tier 3,54,0
+55,149828,18,High School,Tier 3,30,1
+23,115402,33,PhD,Tier 3,43,1
+61,22983,9,High School,Tier 2,40,0
+62,117241,24,PhD,Tier 2,21,1
+49,40662,1,High School,Tier 3,59,0
+62,43510,10,High School,Tier 2,38,0
+64,98187,30,Bachelor,Tier 3,58,1
+38,60998,14,Master,Tier 2,47,1
+33,76846,8,PhD,Tier 1,36,1
+38,114071,22,Bachelor,Tier 1,25,1
+28,26640,18,High School,Tier 3,38,0
+54,64547,8,PhD,Tier 2,57,0
+53,74620,34,High School,Tier 2,47,1
+52,35317,20,Master,Tier 1,21,1
+36,135608,8,Bachelor,Tier 1,57,0
+37,27564,27,Master,Tier 3,56,1
+35,47345,6,Bachelor,Tier 1,23,0
+64,133824,15,High School,Tier 3,41,1
+58,114223,15,Master,Tier 1,45,1
+31,143372,32,Master,Tier 1,55,1
+32,99273,3,High School,Tier 2,32,0
+48,94859,3,Master,Tier 1,51,1
+18,100765,38,PhD,Tier 1,36,1
+20,130017,39,Bachelor,Tier 3,55,1
+33,94038,16,Bachelor,Tier 1,38,1
+40,143618,36,Bachelor,Tier 3,54,1
+28,72393,38,PhD,Tier 1,59,1
+29,86081,28,Bachelor,Tier 1,47,1
+27,145341,35,High School,Tier 3,20,1
+49,122650,37,Master,Tier 2,37,1
+33,49430,38,PhD,Tier 3,59,1
+25,95532,36,Bachelor,Tier 3,52,1
+55,47788,34,High School,Tier 3,31,0
+29,115505,6,Master,Tier 2,27,1
+41,68543,26,Master,Tier 1,43,1
+45,33919,27,PhD,Tier 3,35,1
+25,89346,21,PhD,Tier 3,23,1
+45,116122,13,PhD,Tier 2,57,1
+53,59974,6,High School,Tier 3,46,0
+43,127309,36,High School,Tier 1,28,1
+25,36371,21,PhD,Tier 2,35,1
+45,65084,4,Bachelor,Tier 1,31,0
+45,49629,1,Master,Tier 1,50,0
+54,71184,26,Master,Tier 2,43,1
+58,81916,20,High School,Tier 3,33,1
+53,147293,37,Master,Tier 1,44,1
+44,93972,14,Bachelor,Tier 1,53,1
+34,82187,20,Master,Tier 1,22,1
+26,32984,9,High School,Tier 1,43,0
+50,53039,22,High School,Tier 2,28,0
+37,105431,38,Bachelor,Tier 2,45,1
+30,103691,4,Bachelor,Tier 1,39,0
+45,78606,0,Master,Tier 3,59,1
+46,30616,12,Master,Tier 1,29,1
+30,122665,20,High School,Tier 3,38,1
+63,125373,25,Bachelor,Tier 1,22,1
+52,70072,20,Bachelor,Tier 3,43,1
+23,44574,17,Bachelor,Tier 1,24,0
+35,23430,36,Master,Tier 3,22,1
+22,139123,31,Bachelor,Tier 1,46,1
+64,32676,35,High School,Tier 1,35,0
+42,30816,16,High School,Tier 3,34,0
+19,52733,34,Master,Tier 2,54,1
+27,105680,10,PhD,Tier 3,31,1
+47,22050,20,Master,Tier 2,45,1
+62,129996,25,PhD,Tier 1,53,1
+22,53933,3,Bachelor,Tier 3,42,0
+50,44951,33,Master,Tier 3,50,1
+18,52413,17,High School,Tier 3,39,0
+35,54801,39,Bachelor,Tier 2,31,0
+49,75619,34,High School,Tier 2,42,1
+64,52913,28,Bachelor,Tier 1,23,0
+28,132573,28,Master,Tier 2,42,1
+38,139076,37,PhD,Tier 2,20,1
+43,60600,20,Bachelor,Tier 1,44,0
+42,77775,12,PhD,Tier 3,21,1
+39,110816,16,Bachelor,Tier 3,49,1
+44,149972,8,High School,Tier 1,22,0
+30,110093,0,High School,Tier 3,40,0
+50,132590,1,Bachelor,Tier 2,44,0
+51,55400,28,PhD,Tier 1,39,1
+58,24494,32,Master,Tier 1,41,1
+52,100688,9,Master,Tier 1,40,1
+18,142744,39,High School,Tier 3,52,1
+38,109431,20,Master,Tier 1,57,1
+23,94691,27,High School,Tier 1,34,1
+45,117419,10,Master,Tier 1,34,1
+34,128730,33,Bachelor,Tier 3,44,1
+22,63001,7,High School,Tier 2,40,0
+48,87364,21,High School,Tier 1,43,1
+22,144988,7,Bachelor,Tier 2,24,0
+55,65028,14,High School,Tier 3,25,0
+20,127434,16,Master,Tier 3,42,1
+40,117659,22,Master,Tier 3,23,1
+54,57573,23,High School,Tier 3,46,0
+54,20806,18,Master,Tier 2,37,1
+27,144343,4,PhD,Tier 1,40,1
+27,76638,31,High School,Tier 3,47,1
+36,148301,0,Bachelor,Tier 3,54,0
+34,146295,22,PhD,Tier 2,41,1
+38,126506,36,High School,Tier 2,59,1
+31,49757,7,Bachelor,Tier 3,42,0
+26,54636,12,Master,Tier 1,22,1
+63,100097,7,Bachelor,Tier 1,59,0
+18,68280,22,PhD,Tier 3,29,1
+62,44262,0,Master,Tier 2,44,0
+30,100435,23,High School,Tier 3,27,1
+21,82211,34,Master,Tier 3,30,1
+18,74842,23,High School,Tier 2,24,1
+57,148583,16,High School,Tier 3,56,1
+49,76979,4,Bachelor,Tier 3,57,0
+51,134524,19,Bachelor,Tier 3,48,1
+45,101470,20,Bachelor,Tier 2,24,1
+48,58197,39,PhD,Tier 1,28,1
+25,61844,30,PhD,Tier 1,21,1
+56,84754,35,Bachelor,Tier 2,20,1
+43,121868,10,PhD,Tier 1,59,1
+51,54157,14,Master,Tier 3,49,1
+20,97129,18,Master,Tier 1,30,1
+29,60042,6,PhD,Tier 3,47,0
+18,81665,27,PhD,Tier 1,31,1
+61,135512,4,Master,Tier 2,58,1
+22,136953,4,High School,Tier 1,45,0
+47,102856,29,Master,Tier 1,32,1
+47,47376,31,Master,Tier 1,27,1
+34,129049,7,PhD,Tier 2,47,1
+64,75554,9,Master,Tier 1,49,1
+40,34199,37,PhD,Tier 2,28,1
+32,138533,31,PhD,Tier 3,58,1
+54,101412,27,Bachelor,Tier 1,50,1
+38,70948,16,Master,Tier 2,40,1
+31,93781,30,High School,Tier 2,53,1
+19,92750,7,Bachelor,Tier 1,50,0
+28,86262,39,PhD,Tier 3,44,1
+56,137424,24,PhD,Tier 2,31,1
+55,66600,8,High School,Tier 1,20,0
+51,96898,1,PhD,Tier 3,41,1
+55,82483,14,Master,Tier 2,59,1
+51,38297,2,Bachelor,Tier 2,56,0
+35,50448,35,PhD,Tier 3,20,1
+47,46172,3,PhD,Tier 3,20,0
+32,62874,13,High School,Tier 1,40,0
+44,27657,24,Master,Tier 1,34,1
+51,104386,9,PhD,Tier 2,36,1
+55,145617,20,High School,Tier 3,41,1
+50,45425,35,PhD,Tier 3,57,1
+41,46685,11,High School,Tier 3,54,0
+32,142000,26,High School,Tier 2,35,1
+47,132855,39,Master,Tier 3,27,1
+59,44578,1,PhD,Tier 3,36,0
+34,48831,12,Master,Tier 2,36,1
+22,27906,31,High School,Tier 1,45,0
+46,81413,30,Bachelor,Tier 1,32,1
+21,74028,15,PhD,Tier 2,36,1
+27,27287,31,Bachelor,Tier 3,57,0
+34,53660,31,PhD,Tier 2,36,1
+27,95758,33,Master,Tier 1,33,1
+34,80504,10,Master,Tier 1,25,1
+37,79720,9,Master,Tier 2,54,1
+41,122979,14,Master,Tier 2,33,1
+22,54701,16,Master,Tier 1,27,1
+51,103300,39,Bachelor,Tier 2,34,1
+23,130177,17,Master,Tier 1,46,1
+19,37674,8,High School,Tier 2,32,0
+30,103560,24,High School,Tier 2,50,1
+60,131543,39,Bachelor,Tier 2,54,1
+60,43874,13,PhD,Tier 1,25,1
+28,63642,24,High School,Tier 2,24,0
+64,143867,21,PhD,Tier 1,41,1
+40,117820,29,Bachelor,Tier 1,42,1
+33,85160,19,PhD,Tier 2,44,1
+48,37602,20,PhD,Tier 2,53,1
+28,123320,31,PhD,Tier 1,45,1
+33,108801,20,PhD,Tier 1,24,1
+25,45931,34,Bachelor,Tier 3,45,0
+21,114377,31,High School,Tier 1,39,1
+57,49192,29,Master,Tier 3,25,1
+21,66542,38,PhD,Tier 3,25,1
+42,147015,11,High School,Tier 3,37,1
+20,62520,17,High School,Tier 2,23,0
+49,84772,20,Bachelor,Tier 2,36,1
+20,78762,12,High School,Tier 1,33,1
+44,70106,20,Bachelor,Tier 3,33,1
+46,101121,7,PhD,Tier 2,32,1
+49,45559,39,PhD,Tier 2,26,1
+36,125595,6,Master,Tier 2,34,1
+38,53742,22,Master,Tier 2,38,1
+22,89669,31,Master,Tier 2,54,1
+35,100199,10,High School,Tier 3,36,0
+45,41754,21,PhD,Tier 3,54,1
+59,23972,21,Bachelor,Tier 3,38,0
+39,90831,24,Master,Tier 3,39,1
+38,132217,21,Bachelor,Tier 1,55,1
+23,61873,27,Bachelor,Tier 3,54,0
+18,114661,28,Master,Tier 2,51,1
+22,126532,12,PhD,Tier 3,59,1
+58,146267,17,Master,Tier 1,43,1
+29,29903,1,Bachelor,Tier 2,36,0
+43,23020,28,Master,Tier 3,26,1
+63,61755,20,Bachelor,Tier 3,20,0
+51,105956,14,Bachelor,Tier 3,54,1
+31,106988,26,Master,Tier 2,51,1
+43,65648,30,High School,Tier 2,55,0
+62,123537,14,Master,Tier 1,32,1
+44,145991,22,High School,Tier 2,25,1
+26,29516,23,Bachelor,Tier 2,33,0
+43,132863,12,Bachelor,Tier 3,56,1
+64,135005,21,High School,Tier 2,34,1
+39,22396,36,Bachelor,Tier 3,23,0
+64,104082,32,High School,Tier 3,59,1
+47,39129,2,High School,Tier 2,35,0
+60,148322,18,Bachelor,Tier 1,47,1
+34,21591,22,PhD,Tier 1,35,1
+43,31303,28,High School,Tier 2,23,0
+53,50561,29,Master,Tier 1,45,1
+18,91719,38,Master,Tier 3,47,1
+25,138618,24,Bachelor,Tier 3,51,1
+52,112108,36,PhD,Tier 2,21,1
+32,148748,7,Bachelor,Tier 1,50,0
+64,119616,15,PhD,Tier 1,22,1
+39,144165,7,High School,Tier 3,27,0
+31,106231,0,High School,Tier 2,43,0
+43,27314,4,High School,Tier 1,34,0
+45,137071,2,High School,Tier 2,50,0
+40,39623,0,Master,Tier 1,28,0
+31,87675,3,Master,Tier 3,58,1
+41,132992,39,Bachelor,Tier 3,21,1
+19,116826,34,PhD,Tier 2,27,1
+62,85082,31,High School,Tier 3,26,1
+43,149839,33,High School,Tier 1,58,1
+31,103624,24,PhD,Tier 3,35,1
+24,125228,9,PhD,Tier 2,54,1
+20,53130,20,Bachelor,Tier 2,49,0
+64,71756,38,PhD,Tier 2,29,1
+40,117624,26,High School,Tier 1,57,1
+63,46292,26,High School,Tier 1,37,0
+60,131785,1,High School,Tier 1,24,0
+64,147331,12,High School,Tier 1,48,1
+62,106206,8,High School,Tier 1,58,0
+35,89274,35,Bachelor,Tier 3,53,1
+55,22469,21,High School,Tier 1,42,0
+52,73947,25,Bachelor,Tier 1,24,1
+32,42534,11,High School,Tier 3,49,0
+42,83620,16,Master,Tier 1,25,1
+54,68874,13,Master,Tier 2,23,1
+45,69708,13,Master,Tier 1,48,1
+27,94553,33,Master,Tier 1,42,1
+56,88344,19,Bachelor,Tier 2,25,1
+34,69138,10,Bachelor,Tier 2,51,0
+56,74302,15,PhD,Tier 2,37,1
+39,67638,30,High School,Tier 2,34,0
+43,98249,5,Master,Tier 1,59,1
+61,125865,18,Bachelor,Tier 2,51,1
+42,22719,36,High School,Tier 2,28,0
+34,42890,3,High School,Tier 3,56,0
+30,97236,3,Bachelor,Tier 2,29,0
+37,56509,19,Master,Tier 2,39,1
+42,62534,9,PhD,Tier 3,25,0
+21,122302,23,High School,Tier 3,22,1
+27,112241,34,PhD,Tier 1,30,1
+20,38787,25,Master,Tier 3,36,1
+58,146209,36,Master,Tier 1,51,1
+62,68845,37,PhD,Tier 3,23,1
+35,77932,20,Master,Tier 3,23,1
+64,112124,39,High School,Tier 1,36,1
+53,111659,38,PhD,Tier 3,38,1
+64,53062,20,Master,Tier 1,24,1
+39,95713,9,PhD,Tier 3,51,1
+51,107263,37,High School,Tier 2,41,1
+64,115756,3,Master,Tier 3,25,1
+25,80461,19,High School,Tier 1,54,1
+57,95418,16,Master,Tier 3,41,1
+61,86672,6,Bachelor,Tier 1,20,0
+36,148232,3,Master,Tier 1,39,1
+59,54832,28,PhD,Tier 2,41,1
+58,147335,13,Master,Tier 2,30,1
+54,51966,2,High School,Tier 1,32,0
+23,92545,23,High School,Tier 3,22,1
+43,32987,36,Master,Tier 1,28,1
+51,57311,15,PhD,Tier 1,31,1
+62,51575,3,Bachelor,Tier 3,42,0
+23,83852,23,PhD,Tier 3,33,1
+54,147650,33,Bachelor,Tier 3,52,1
+50,21007,29,High School,Tier 3,37,0
+39,90981,17,PhD,Tier 1,28,1
+38,96242,18,Bachelor,Tier 1,42,1
+23,67517,30,Master,Tier 2,29,1
+23,130022,18,High School,Tier 1,38,1
+21,49257,18,Master,Tier 3,24,1
+47,107272,21,High School,Tier 2,42,1
+28,62207,23,PhD,Tier 3,49,1
+47,33281,11,PhD,Tier 1,44,1
+48,81246,29,High School,Tier 2,47,1
+41,21435,37,High School,Tier 3,53,0
+26,118875,30,High School,Tier 2,44,1
+20,120686,35,PhD,Tier 2,29,1
+48,111357,18,Bachelor,Tier 1,33,1
+57,46660,35,Master,Tier 3,49,1
+54,25084,29,Master,Tier 2,44,1
+53,102197,32,PhD,Tier 2,33,1
+41,33507,17,Master,Tier 3,54,1
+48,92595,27,High School,Tier 2,53,1
+23,103807,10,Bachelor,Tier 2,29,0
+19,65539,32,Master,Tier 2,54,1
+37,135953,16,Bachelor,Tier 3,30,1
+45,27491,5,High School,Tier 3,30,0
+28,147706,3,Master,Tier 3,40,1
+21,132831,19,PhD,Tier 3,40,1
+32,70192,26,Bachelor,Tier 1,41,1
+23,100395,14,High School,Tier 2,26,1
+47,143797,5,Bachelor,Tier 3,36,0
+55,83888,13,Master,Tier 2,21,1
+19,93609,10,Master,Tier 2,31,1
+32,29077,38,PhD,Tier 1,37,1
+28,137440,8,High School,Tier 3,30,0
+25,142901,25,High School,Tier 3,35,1
+43,40953,15,PhD,Tier 2,37,1
+62,96919,4,PhD,Tier 3,54,1
+61,134682,9,High School,Tier 2,45,0
+22,141041,2,Bachelor,Tier 2,35,0
+23,87889,12,Bachelor,Tier 1,25,1
+43,43821,29,PhD,Tier 1,31,1
+21,57567,5,Bachelor,Tier 1,32,0
+36,135374,16,High School,Tier 2,23,1
+37,44860,18,Master,Tier 3,58,1
+50,41195,34,Master,Tier 1,21,1
+37,97475,25,Bachelor,Tier 3,45,1
+29,110874,4,PhD,Tier 1,46,1
+64,107266,28,PhD,Tier 1,46,1
+18,41427,36,PhD,Tier 2,34,1
+43,120732,19,PhD,Tier 1,27,1
+31,47083,20,PhD,Tier 1,26,1
+55,107046,9,Bachelor,Tier 2,59,0
+54,77372,4,Master,Tier 3,31,1
+28,143786,35,Master,Tier 1,32,1
+53,64064,5,Bachelor,Tier 2,36,0
+30,27813,25,PhD,Tier 1,36,1
+60,51598,3,Bachelor,Tier 2,55,0
+20,132718,38,Master,Tier 3,40,1
+50,146879,38,High School,Tier 3,27,1
+23,113106,34,Bachelor,Tier 2,24,1
+27,47082,0,PhD,Tier 2,45,0
+22,49241,23,Master,Tier 2,35,1
+40,116214,35,Master,Tier 3,55,1
+27,64569,5,Master,Tier 1,47,0
+61,31745,30,Master,Tier 3,48,1
+19,46029,19,PhD,Tier 2,31,1

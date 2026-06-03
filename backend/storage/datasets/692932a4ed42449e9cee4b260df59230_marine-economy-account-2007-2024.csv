@@ -1,0 +1,859 @@
+year,category,variable,units,magnitude,source,data_value,flag
+2007,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,42.1,F
+2008,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,39.4,R
+2009,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,39.8,F
+2010,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,40.8,F
+2011,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,39.9,F
+2012,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,41.6,F
+2013,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,41.7,F
+2014,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,41.1,F
+2015,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,40.3,F
+2016,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,40.8,F
+2017,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,41.6,F
+2018,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,41.7,F
+2019,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,41.4,F
+2020,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,42.7,F
+2021,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,38.7,F
+2022,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,38.2,F
+2023,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,37.2,P
+2024,Fisheries and aquaculture,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,36.6,P
+2007,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,24.5,F
+2008,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,13.5,F
+2009,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,16.2,F
+2010,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,17,F
+2011,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,18.5,F
+2012,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,19,F
+2013,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,19.8,F
+2014,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,20.4,F
+2015,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,22,F
+2016,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,29.4,F
+2017,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,27.8,R
+2018,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,28,R
+2019,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,27.7,R
+2020,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,28.3,F
+2021,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,27.5,F
+2022,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,24.1,F
+2023,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,23.8,P
+2024,Fisheries and aquaculture,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,27.6,P
+2007,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,41.6,F
+2008,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,38.4,F
+2009,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,38.9,F
+2010,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,38.6,F
+2011,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,38.6,F
+2012,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,40.3,F
+2013,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,39.8,F
+2014,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,39.9,F
+2015,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,34.3,F
+2016,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,33.6,F
+2017,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,35.3,F
+2018,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,35.9,F
+2019,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,35,F
+2020,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,36.1,F
+2021,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,36.9,F
+2022,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,34.7,F
+2023,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,35.2,P
+2024,Fisheries and aquaculture,Contribution to marine economy earnings,Proportion,Actual,LEED,31.7,P
+2007,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2008,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.3,F
+2009,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2010,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2011,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2012,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2013,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2014,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2015,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2016,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.5,F
+2017,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2018,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2019,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2020,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2021,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2022,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.3,F
+2023,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.3,P
+2024,Fisheries and aquaculture,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.3,P
+2007,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,715722,F
+2008,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,564630,F
+2009,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,688792,F
+2010,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,762224,F
+2011,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,851073,F
+2012,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,839194,F
+2013,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,854833,F
+2014,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,836966,R
+2015,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,932059,R
+2016,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,1155880,R
+2017,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,1072834,R
+2018,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,1162410,R
+2019,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,1196537,R
+2020,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,1298030,R
+2021,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,1153719,R
+2022,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,1032850,R
+2023,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,1145184,P
+2024,Fisheries and aquaculture,GDP,Dollars,Thousands,Environmental Accounts,1427843,P
+2007,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,615354,F
+2008,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,591765,F
+2009,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,637548,F
+2010,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,623250,F
+2011,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,650658,F
+2012,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,703318,F
+2013,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,692340,F
+2014,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,691232,F
+2015,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,670046,F
+2016,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,671836,F
+2017,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,714778,F
+2018,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,763851,F
+2019,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,785034,F
+2020,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,837069,F
+2021,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,857135,F
+2022,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,861731,F
+2023,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,924909,P
+2024,Fisheries and aquaculture,Gross earnings,Dollars,Thousands,LEED,847304,P
+2007,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,39137,R
+2008,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,40380,F
+2009,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,43755,R
+2010,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,45153,R
+2011,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,48401,R
+2012,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,49859,R
+2013,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,50301,R
+2014,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,48002,R
+2015,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,47370,F
+2016,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,46032,R
+2017,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,45151,R
+2018,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,47064,R
+2019,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,47595,R
+2020,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,48249,R
+2021,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,56044,R
+2022,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,58407,R
+2023,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,63437,P
+2024,Fisheries and aquaculture,Mean earnings,Dollars,Actual,LEED,61093,P
+2007,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,15723,F
+2008,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,14655,R
+2009,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,14571,F
+2010,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,13803,F
+2011,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,13443,F
+2012,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,14106,F
+2013,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,13764,F
+2014,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,14400,F
+2015,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,14145,F
+2016,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,14595,F
+2017,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,15831,F
+2018,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,16230,F
+2019,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,16494,F
+2020,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,17349,F
+2021,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,15294,F
+2022,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,14754,R
+2023,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,14580,P
+2024,Fisheries and aquaculture,Wage and salary earners,Number,Actual,LEED,13869,P
+2009,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2010,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2011,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2012,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2013,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2014,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2015,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2016,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2017,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2018,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2019,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2020,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2021,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.2,F
+2022,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.3,F
+2023,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.3,P
+2024,Government and defence,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.3,P
+2009,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2010,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2011,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2012,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2013,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2014,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2015,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2016,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2017,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2018,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2019,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2020,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2021,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2022,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2023,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,P
+2024,Government and defence,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,P
+2009,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,3297,F
+2010,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,2481,F
+2011,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,3195,F
+2012,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,5581,F
+2013,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,5408,F
+2014,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,5551,F
+2015,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,5179,F
+2016,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,4541,F
+2017,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,4416,F
+2018,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,4376,F
+2019,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,5007,F
+2020,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,5541,F
+2021,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,6729,F
+2022,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,12407,F
+2023,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,12802,P
+2024,Government and defence,GDP,Dollars,Thousands,Environmental Accounts,14070,P
+2007,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.9,F
+2008,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.5,F
+2009,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.7,F
+2010,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.5,F
+2011,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.3,F
+2012,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.7,F
+2013,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.6,F
+2014,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.5,F
+2015,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.5,F
+2016,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.5,F
+2017,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.5,F
+2018,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.4,F
+2019,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.3,F
+2020,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.1,F
+2021,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.2,F
+2022,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.8,F
+2023,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.7,P
+2024,Marine services,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4,P
+2007,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,,F
+2008,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,,F
+2009,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.9,F
+2010,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,3.1,F
+2011,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.6,F
+2012,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,3.2,F
+2013,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,3.6,F
+2014,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,3.9,F
+2015,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,5.5,F
+2016,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,4.9,F
+2017,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,-0.2,F
+2018,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.2,R
+2019,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,3.8,R
+2020,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,4.9,F
+2021,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,5.9,F
+2022,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,7.2,F
+2023,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,4.9,P
+2024,Marine services,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,5.5,P
+2007,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.4,F
+2008,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,5.3,F
+2009,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,5.7,F
+2010,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,5.9,F
+2011,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,5.2,F
+2012,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.3,F
+2013,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.4,F
+2014,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.7,F
+2015,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.4,F
+2016,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.4,F
+2017,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.3,F
+2018,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.7,F
+2019,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.5,F
+2020,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.1,F
+2021,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4,F
+2022,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.3,F
+2023,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.6,P
+2024,Marine services,Contribution to marine economy earnings,Proportion,Actual,LEED,4.7,P
+2007,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,,F
+2008,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,,F
+2009,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2010,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2011,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2012,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2013,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2014,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2015,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2016,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2017,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2018,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,F
+2019,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2020,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2021,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2022,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,F
+2023,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,P
+2024,Marine services,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.1,P
+2007,Marine services,GDP,Dollars,Thousands,Environmental Accounts,,F
+2008,Marine services,GDP,Dollars,Thousands,Environmental Accounts,,F
+2009,Marine services,GDP,Dollars,Thousands,Environmental Accounts,125559,F
+2010,Marine services,GDP,Dollars,Thousands,Environmental Accounts,136988,F
+2011,Marine services,GDP,Dollars,Thousands,Environmental Accounts,120133,F
+2012,Marine services,GDP,Dollars,Thousands,Environmental Accounts,139336,F
+2013,Marine services,GDP,Dollars,Thousands,Environmental Accounts,154239,F
+2014,Marine services,GDP,Dollars,Thousands,Environmental Accounts,158395,R
+2015,Marine services,GDP,Dollars,Thousands,Environmental Accounts,234568,R
+2016,Marine services,GDP,Dollars,Thousands,Environmental Accounts,194159,R
+2017,Marine services,GDP,Dollars,Thousands,Environmental Accounts,-6592,R
+2018,Marine services,GDP,Dollars,Thousands,Environmental Accounts,91410,R
+2019,Marine services,GDP,Dollars,Thousands,Environmental Accounts,163504,R
+2020,Marine services,GDP,Dollars,Thousands,Environmental Accounts,225909,R
+2021,Marine services,GDP,Dollars,Thousands,Environmental Accounts,245851,R
+2022,Marine services,GDP,Dollars,Thousands,Environmental Accounts,307695,R
+2023,Marine services,GDP,Dollars,Thousands,Environmental Accounts,237849,P
+2024,Marine services,GDP,Dollars,Thousands,Environmental Accounts,283387,P
+2007,Marine services,Gross earnings,Dollars,Thousands,LEED,65380,F
+2008,Marine services,Gross earnings,Dollars,Thousands,LEED,80915,F
+2009,Marine services,Gross earnings,Dollars,Thousands,LEED,92838,F
+2010,Marine services,Gross earnings,Dollars,Thousands,LEED,95249,F
+2011,Marine services,Gross earnings,Dollars,Thousands,LEED,88071,F
+2012,Marine services,Gross earnings,Dollars,Thousands,LEED,75777,F
+2013,Marine services,Gross earnings,Dollars,Thousands,LEED,76292,F
+2014,Marine services,Gross earnings,Dollars,Thousands,LEED,81033,F
+2015,Marine services,Gross earnings,Dollars,Thousands,LEED,85974,F
+2016,Marine services,Gross earnings,Dollars,Thousands,LEED,87321,F
+2017,Marine services,Gross earnings,Dollars,Thousands,LEED,87126,F
+2018,Marine services,Gross earnings,Dollars,Thousands,LEED,100761,F
+2019,Marine services,Gross earnings,Dollars,Thousands,LEED,100562,F
+2020,Marine services,Gross earnings,Dollars,Thousands,LEED,94355,F
+2021,Marine services,Gross earnings,Dollars,Thousands,LEED,93367,F
+2022,Marine services,Gross earnings,Dollars,Thousands,LEED,105819,F
+2023,Marine services,Gross earnings,Dollars,Thousands,LEED,120759,P
+2024,Marine services,Gross earnings,Dollars,Thousands,LEED,126896,P
+2007,Marine services,Mean earnings,Dollars,Actual,LEED,44567,R
+2008,Marine services,Mean earnings,Dollars,Actual,LEED,48250,R
+2009,Marine services,Mean earnings,Dollars,Actual,LEED,54007,R
+2010,Marine services,Mean earnings,Dollars,Actual,LEED,62622,R
+2011,Marine services,Mean earnings,Dollars,Actual,LEED,61545,R
+2012,Marine services,Mean earnings,Dollars,Actual,LEED,59997,R
+2013,Marine services,Mean earnings,Dollars,Actual,LEED,63418,R
+2014,Marine services,Mean earnings,Dollars,Actual,LEED,66694,R
+2015,Marine services,Mean earnings,Dollars,Actual,LEED,70069,R
+2016,Marine services,Mean earnings,Dollars,Actual,LEED,68811,R
+2017,Marine services,Mean earnings,Dollars,Actual,LEED,64538,R
+2018,Marine services,Mean earnings,Dollars,Actual,LEED,75139,R
+2019,Marine services,Mean earnings,Dollars,Actual,LEED,75497,R
+2020,Marine services,Mean earnings,Dollars,Actual,LEED,74004,R
+2021,Marine services,Mean earnings,Dollars,Actual,LEED,74456,R
+2022,Marine services,Mean earnings,Dollars,Actual,LEED,71839,R
+2023,Marine services,Mean earnings,Dollars,Actual,LEED,83167,P
+2024,Marine services,Mean earnings,Dollars,Actual,LEED,83594,P
+2007,Marine services,Wage and salary earners,Number,Actual,LEED,1467,F
+2008,Marine services,Wage and salary earners,Number,Actual,LEED,1677,R
+2009,Marine services,Wage and salary earners,Number,Actual,LEED,1719,F
+2010,Marine services,Wage and salary earners,Number,Actual,LEED,1521,F
+2011,Marine services,Wage and salary earners,Number,Actual,LEED,1431,F
+2012,Marine services,Wage and salary earners,Number,Actual,LEED,1263,R
+2013,Marine services,Wage and salary earners,Number,Actual,LEED,1203,R
+2014,Marine services,Wage and salary earners,Number,Actual,LEED,1215,F
+2015,Marine services,Wage and salary earners,Number,Actual,LEED,1227,F
+2016,Marine services,Wage and salary earners,Number,Actual,LEED,1269,F
+2017,Marine services,Wage and salary earners,Number,Actual,LEED,1350,F
+2018,Marine services,Wage and salary earners,Number,Actual,LEED,1341,F
+2019,Marine services,Wage and salary earners,Number,Actual,LEED,1332,F
+2020,Marine services,Wage and salary earners,Number,Actual,LEED,1275,R
+2021,Marine services,Wage and salary earners,Number,Actual,LEED,1254,F
+2022,Marine services,Wage and salary earners,Number,Actual,LEED,1473,F
+2023,Marine services,Wage and salary earners,Number,Actual,LEED,1452,P
+2024,Marine services,Wage and salary earners,Number,Actual,LEED,1518,P
+2007,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3,R
+2008,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.3,R
+2009,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3,R
+2010,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.9,R
+2011,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3,R
+2012,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.9,R
+2013,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.9,R
+2014,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.9,R
+2015,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.9,R
+2016,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.2,R
+2017,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.2,R
+2018,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.2,R
+2019,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.4,R
+2020,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.4,R
+2021,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.6,R
+2022,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.2,R
+2023,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.1,P
+2024,Marine tourism and recreation,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.2,P
+2007,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,,R
+2008,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,,R
+2009,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.6,R
+2010,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.8,R
+2011,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.6,R
+2012,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,1.2,R
+2013,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,1,R
+2014,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.2,R
+2015,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,0.8,R
+2016,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,1.6,R
+2017,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.2,R
+2018,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.3,R
+2019,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.4,R
+2020,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.2,R
+2021,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,3,R
+2022,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.9,R
+2023,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.5,P
+2024,Marine tourism and recreation,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,2.2,P
+2007,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2,R
+2008,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2.1,R
+2009,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,1.9,R
+2010,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,1.9,R
+2011,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,1.8,R
+2012,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,1.8,R
+2013,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,1.8,R
+2014,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,1.9,R
+2015,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,1.8,R
+2016,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,1.9,R
+2017,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2.2,R
+2018,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2.2,R
+2019,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2.3,R
+2020,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2.3,R
+2021,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2.5,R
+2022,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2.7,R
+2023,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2.8,P
+2024,Marine tourism and recreation,Contribution to marine economy earnings,Proportion,Actual,LEED,2.7,P
+2007,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,,R
+2008,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,,R
+2009,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2010,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2011,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2012,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2013,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2014,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2015,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2016,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2017,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2018,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2019,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2020,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2021,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2022,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,R
+2023,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,P
+2024,Marine tourism and recreation,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0,P
+2007,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,,R
+2008,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,,R
+2009,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,27078,R
+2010,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,35932,R
+2011,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,28580,R
+2012,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,51586,R
+2013,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,43041,R
+2014,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,10104,R
+2015,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,33163,R
+2016,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,62949,R
+2017,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,83618,R
+2018,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,94967,R
+2019,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,101837,R
+2020,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,100009,R
+2021,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,124625,R
+2022,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,125106,R
+2023,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,120673,P
+2024,Marine tourism and recreation,GDP,Dollars,Thousands,Environmental Accounts,113920,P
+2007,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,28948,R
+2008,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,33070,R
+2009,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,31817,R
+2010,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,30274,R
+2011,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,30578,R
+2012,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,31572,R
+2013,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,30939,R
+2014,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,32173,R
+2015,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,34378,R
+2016,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,38667,R
+2017,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,43754,R
+2018,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,46726,R
+2019,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,51550,R
+2020,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,53890,R
+2021,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,57542,R
+2022,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,67292,R
+2023,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,73453,P
+2024,Marine tourism and recreation,Gross earnings,Dollars,Thousands,LEED,72660,P
+2007,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,25595,R
+2008,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,27018,R
+2009,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,29460,R
+2010,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,30488,R
+2011,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,30701,R
+2012,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,31698,R
+2013,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,31929,R
+2014,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,32109,R
+2015,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,34004,R
+2016,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,34189,R
+2017,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,36012,R
+2018,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,37173,R
+2019,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,38356,R
+2020,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,39221,R
+2021,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,40466,R
+2022,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,41926,R
+2023,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,45680,P
+2024,Marine tourism and recreation,Mean earnings,Dollars,Actual,LEED,46133,P
+2007,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1131,R
+2008,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1224,R
+2009,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1080,R
+2010,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,993,R
+2011,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,996,R
+2012,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,996,R
+2013,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,969,R
+2014,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1002,R
+2015,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1011,R
+2016,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1131,R
+2017,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1215,R
+2018,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1257,R
+2019,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1344,R
+2020,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1374,R
+2021,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1422,R
+2022,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1605,R
+2023,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1608,P
+2024,Marine tourism and recreation,Wage and salary earners,Number,Actual,LEED,1575,P
+2007,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.5,F
+2008,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.5,F
+2009,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.5,F
+2010,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.9,F
+2011,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.9,F
+2012,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.8,F
+2013,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.9,F
+2014,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.7,F
+2015,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.9,F
+2016,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.5,F
+2017,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4.1,F
+2018,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,4,F
+2019,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.7,F
+2020,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3.4,F
+2021,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.7,F
+2022,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.7,F
+2023,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,3,P
+2024,Offshore minerals,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,2.9,P
+2007,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,26.9,F
+2008,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,52.5,F
+2009,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,54.2,F
+2010,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,51.3,F
+2011,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,50.4,F
+2012,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,48,F
+2013,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,45.2,F
+2014,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,41.6,F
+2015,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,38.4,F
+2016,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,24.2,F
+2017,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,24.9,R
+2018,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,26.4,R
+2019,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,23.5,R
+2020,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,21.2,F
+2021,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,14.7,F
+2022,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,16.1,F
+2023,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,18.3,P
+2024,Offshore minerals,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,14.3,P
+2007,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,5.8,F
+2008,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,6.2,F
+2009,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,6.7,F
+2010,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,7.3,F
+2011,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,7.2,F
+2012,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,6.6,F
+2013,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,6.8,F
+2014,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,11.6,F
+2015,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,12.2,F
+2016,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,11.3,F
+2017,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,10.2,F
+2018,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,9.7,F
+2019,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,9.4,F
+2020,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,7.3,F
+2021,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,5.2,F
+2022,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,5.7,F
+2023,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,5.4,P
+2024,Offshore minerals,Contribution to marine economy earnings,Proportion,Actual,LEED,6.4,P
+2007,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.5,F
+2008,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.2,F
+2009,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.2,F
+2010,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.2,F
+2011,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.1,F
+2012,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1,F
+2013,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.9,F
+2014,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.7,F
+2015,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.7,F
+2016,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2017,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2018,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.4,F
+2019,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.3,F
+2020,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.3,F
+2021,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.2,F
+2022,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.2,F
+2023,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.2,P
+2024,Offshore minerals,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.2,P
+2007,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,787078,F
+2008,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,2200130,F
+2009,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,2309240,F
+2010,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,2297657,F
+2011,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,2322137,F
+2012,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,2117062,F
+2013,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,1952467,R
+2014,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,1707355,R
+2015,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,1627179,R
+2016,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,949345,R
+2017,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,962463,R
+2018,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,1096010,R
+2019,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,1017563,R
+2020,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,971780,R
+2021,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,616843,R
+2022,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,688533,R
+2023,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,881510,P
+2024,Offshore minerals,GDP,Dollars,Thousands,Environmental Accounts,740314,P
+2007,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,86330,F
+2008,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,95761,F
+2009,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,109183,F
+2010,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,117419,F
+2011,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,121834,F
+2012,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,115350,F
+2013,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,117852,F
+2014,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,200878,F
+2015,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,238285,F
+2016,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,225517,F
+2017,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,205909,F
+2018,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,206436,F
+2019,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,211368,F
+2020,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,169383,F
+2021,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,120749,F
+2022,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,140635,F
+2023,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,142548,P
+2024,Offshore minerals,Gross earnings,Dollars,Thousands,LEED,170659,P
+2007,Offshore minerals,Mean earnings,Dollars,Actual,LEED,93735,R
+2008,Offshore minerals,Mean earnings,Dollars,Actual,LEED,103302,R
+2009,Offshore minerals,Mean earnings,Dollars,Actual,LEED,119718,R
+2010,Offshore minerals,Mean earnings,Dollars,Actual,LEED,120429,R
+2011,Offshore minerals,Mean earnings,Dollars,Actual,LEED,124958,R
+2012,Offshore minerals,Mean earnings,Dollars,Actual,LEED,122844,R
+2013,Offshore minerals,Mean earnings,Dollars,Actual,LEED,123535,R
+2014,Offshore minerals,Mean earnings,Dollars,Actual,LEED,121303,R
+2015,Offshore minerals,Mean earnings,Dollars,Actual,LEED,139839,R
+2016,Offshore minerals,Mean earnings,Dollars,Actual,LEED,138951,R
+2017,Offshore minerals,Mean earnings,Dollars,Actual,LEED,132759,R
+2018,Offshore minerals,Mean earnings,Dollars,Actual,LEED,131320,F
+2019,Offshore minerals,Mean earnings,Dollars,Actual,LEED,142913,R
+2020,Offshore minerals,Mean earnings,Dollars,Actual,LEED,123818,R
+2021,Offshore minerals,Mean earnings,Dollars,Actual,LEED,111805,R
+2022,Offshore minerals,Mean earnings,Dollars,Actual,LEED,136671,R
+2023,Offshore minerals,Mean earnings,Dollars,Actual,LEED,120599,P
+2024,Offshore minerals,Mean earnings,Dollars,Actual,LEED,153747,P
+2007,Offshore minerals,Wage and salary earners,Number,Actual,LEED,921,F
+2008,Offshore minerals,Wage and salary earners,Number,Actual,LEED,927,F
+2009,Offshore minerals,Wage and salary earners,Number,Actual,LEED,912,F
+2010,Offshore minerals,Wage and salary earners,Number,Actual,LEED,975,F
+2011,Offshore minerals,Wage and salary earners,Number,Actual,LEED,975,F
+2012,Offshore minerals,Wage and salary earners,Number,Actual,LEED,939,F
+2013,Offshore minerals,Wage and salary earners,Number,Actual,LEED,954,R
+2014,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1656,F
+2015,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1704,F
+2016,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1623,F
+2017,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1551,F
+2018,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1572,F
+2019,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1479,F
+2020,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1368,F
+2021,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1080,F
+2022,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1029,R
+2023,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1182,P
+2024,Offshore minerals,Wage and salary earners,Number,Actual,LEED,1110,P
+2007,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,48.5,F
+2008,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,50.4,F
+2009,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,50,F
+2010,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,48.9,F
+2011,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,50,F
+2012,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,48.9,R
+2013,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,48.9,F
+2014,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,47.9,F
+2015,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,48.5,F
+2016,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,47.9,F
+2017,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,47.6,F
+2018,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,47.5,F
+2019,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,48.2,F
+2020,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,47.4,F
+2021,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,51.8,F
+2022,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,51.2,F
+2023,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,52,P
+2024,Shipping,Cont. to ME Wage and salary earners,Proportion,Actual,LEED,52.3,P
+2007,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,40.7,F
+2008,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,28.5,F
+2009,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,25.9,F
+2010,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,27.8,F
+2011,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,27.9,F
+2012,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,28.6,F
+2013,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,30.2,F
+2014,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,33.7,F
+2015,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,33.2,F
+2016,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,39.7,F
+2017,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,45.2,R
+2018,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,41.1,R
+2019,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,42.6,R
+2020,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,43.3,F
+2021,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,48.8,F
+2022,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,49.5,R
+2023,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,50.2,P
+2024,Shipping,Contribution to marine economy GDP,Proportion,Actual,Environmental Accounts,50.1,P
+2007,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,46.2,F
+2008,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,48,F
+2009,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,46.8,F
+2010,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,46.4,F
+2011,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,47.2,F
+2012,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,46.9,F
+2013,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,47.3,F
+2014,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,41.9,F
+2015,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,47.4,F
+2016,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,48.8,F
+2017,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,48.1,F
+2018,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,47.5,F
+2019,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,48.8,F
+2020,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,50.3,F
+2021,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,51.4,F
+2022,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,52.6,F
+2023,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,51.9,P
+2024,Shipping,Contribution to marine economy earnings,Proportion,Actual,LEED,54.5,P
+2007,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.7,F
+2008,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2009,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2010,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2011,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2012,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2013,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2014,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2015,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2016,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2017,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,R
+2018,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2019,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2020,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2021,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2022,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,F
+2023,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,P
+2024,Shipping,Contribution to total GDP,Proportion,Actual,Environmental Accounts,0.6,P
+2007,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1188749,F
+2008,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1194751,F
+2009,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1102803,F
+2010,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1245303,F
+2011,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1286010,F
+2012,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1260951,F
+2013,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1304871,F
+2014,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1380951,R
+2015,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1408788,R
+2016,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1558924,R
+2017,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1743755,R
+2018,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1707446,R
+2019,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1842495,R
+2020,Shipping,GDP,Dollars,Thousands,Environmental Accounts,1983062,R
+2021,Shipping,GDP,Dollars,Thousands,Environmental Accounts,2048264,R
+2022,Shipping,GDP,Dollars,Thousands,Environmental Accounts,2119874,R
+2023,Shipping,GDP,Dollars,Thousands,Environmental Accounts,2415371,P
+2024,Shipping,GDP,Dollars,Thousands,Environmental Accounts,2589304,P
+2007,Shipping,Gross earnings,Dollars,Thousands,LEED,684551,F
+2008,Shipping,Gross earnings,Dollars,Thousands,LEED,738517,F
+2009,Shipping,Gross earnings,Dollars,Thousands,LEED,765825,F
+2010,Shipping,Gross earnings,Dollars,Thousands,LEED,749520,F
+2011,Shipping,Gross earnings,Dollars,Thousands,LEED,796254,F
+2012,Shipping,Gross earnings,Dollars,Thousands,LEED,818253,F
+2013,Shipping,Gross earnings,Dollars,Thousands,LEED,821804,F
+2014,Shipping,Gross earnings,Dollars,Thousands,LEED,725337,F
+2015,Shipping,Gross earnings,Dollars,Thousands,LEED,927334,F
+2016,Shipping,Gross earnings,Dollars,Thousands,LEED,976316,F
+2017,Shipping,Gross earnings,Dollars,Thousands,LEED,975497,F
+2018,Shipping,Gross earnings,Dollars,Thousands,LEED,1010010,F
+2019,Shipping,Gross earnings,Dollars,Thousands,LEED,1093626,F
+2020,Shipping,Gross earnings,Dollars,Thousands,LEED,1167083,F
+2021,Shipping,Gross earnings,Dollars,Thousands,LEED,1194777,F
+2022,Shipping,Gross earnings,Dollars,Thousands,LEED,1305252,F
+2023,Shipping,Gross earnings,Dollars,Thousands,LEED,1363955,P
+2024,Shipping,Gross earnings,Dollars,Thousands,LEED,1456559,P
+2007,Shipping,Mean earnings,Dollars,Actual,LEED,37791,R
+2008,Shipping,Mean earnings,Dollars,Actual,LEED,39375,R
+2009,Shipping,Mean earnings,Dollars,Actual,LEED,41876,R
+2010,Shipping,Mean earnings,Dollars,Actual,LEED,45368,R
+2011,Shipping,Mean earnings,Dollars,Actual,LEED,47362,R
+2012,Shipping,Mean earnings,Dollars,Actual,LEED,49331,R
+2013,Shipping,Mean earnings,Dollars,Actual,LEED,50946,R
+2014,Shipping,Mean earnings,Dollars,Actual,LEED,43183,R
+2015,Shipping,Mean earnings,Dollars,Actual,LEED,54459,R
+2016,Shipping,Mean earnings,Dollars,Actual,LEED,56985,R
+2017,Shipping,Mean earnings,Dollars,Actual,LEED,53809,R
+2018,Shipping,Mean earnings,Dollars,Actual,LEED,54654,R
+2019,Shipping,Mean earnings,Dollars,Actual,LEED,56906,R
+2020,Shipping,Mean earnings,Dollars,Actual,LEED,60700,F
+2021,Shipping,Mean earnings,Dollars,Actual,LEED,58344,R
+2022,Shipping,Mean earnings,Dollars,Actual,LEED,65952,R
+2023,Shipping,Mean earnings,Dollars,Actual,LEED,66802,P
+2024,Shipping,Mean earnings,Dollars,Actual,LEED,73375,P
+2007,Shipping,Wage and salary earners,Number,Actual,LEED,18114,F
+2008,Shipping,Wage and salary earners,Number,Actual,LEED,18756,F
+2009,Shipping,Wage and salary earners,Number,Actual,LEED,18288,F
+2010,Shipping,Wage and salary earners,Number,Actual,LEED,16521,R
+2011,Shipping,Wage and salary earners,Number,Actual,LEED,16812,F
+2012,Shipping,Wage and salary earners,Number,Actual,LEED,16587,R
+2013,Shipping,Wage and salary earners,Number,Actual,LEED,16131,F
+2014,Shipping,Wage and salary earners,Number,Actual,LEED,16797,F
+2015,Shipping,Wage and salary earners,Number,Actual,LEED,17028,F
+2016,Shipping,Wage and salary earners,Number,Actual,LEED,17133,F
+2017,Shipping,Wage and salary earners,Number,Actual,LEED,18129,F
+2018,Shipping,Wage and salary earners,Number,Actual,LEED,18480,F
+2019,Shipping,Wage and salary earners,Number,Actual,LEED,19218,R
+2020,Shipping,Wage and salary earners,Number,Actual,LEED,19227,F
+2021,Shipping,Wage and salary earners,Number,Actual,LEED,20478,F
+2022,Shipping,Wage and salary earners,Number,Actual,LEED,19791,R
+2023,Shipping,Wage and salary earners,Number,Actual,LEED,20418,P
+2024,Shipping,Wage and salary earners,Number,Actual,LEED,19851,P
+2007,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.7,F
+2008,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,2.2,F
+2009,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,2.2,F
+2010,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,2.3,F
+2011,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,2.3,F
+2012,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,2.1,F
+2013,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,2,F
+2014,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.8,F
+2015,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.7,F
+2016,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.5,F
+2017,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.4,F
+2018,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.4,R
+2019,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.4,F
+2020,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.4,F
+2021,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.3,F
+2022,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.2,F
+2023,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.2,P
+2024,Total marine economy,Contribution to total GDP,Proportion,Actual,Environmental Accounts,1.2,P
+2007,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,2921561,F
+2008,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4187783,F
+2009,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4256769,F
+2010,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4480586,F
+2011,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4611127,F
+2012,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4413710,F
+2013,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4314859,R
+2014,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4099322,R
+2015,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4240936,R
+2016,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,3925797,R
+2017,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,3860495,R
+2018,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4156619,R
+2019,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4326943,R
+2020,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4584331,R
+2021,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4196030,R
+2022,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4286465,R
+2023,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,4813390,P
+2024,Total marine economy,GDP,Dollars,Thousands,Environmental Accounts,5168839,P
+2007,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1480564,F
+2008,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1540028,F
+2009,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1637211,F
+2010,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1615712,F
+2011,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1687395,F
+2012,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1744269,F
+2013,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1739228,F
+2014,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1730652,F
+2015,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1956018,F
+2016,Total marine economy,Gross earnings,Dollars,Thousands,LEED,1999658,F
+2017,Total marine economy,Gross earnings,Dollars,Thousands,LEED,2027065,F
+2018,Total marine economy,Gross earnings,Dollars,Thousands,LEED,2127784,F
+2019,Total marine economy,Gross earnings,Dollars,Thousands,LEED,2242141,F
+2020,Total marine economy,Gross earnings,Dollars,Thousands,LEED,2321779,F
+2021,Total marine economy,Gross earnings,Dollars,Thousands,LEED,2323570,F
+2022,Total marine economy,Gross earnings,Dollars,Thousands,LEED,2480729,F
+2023,Total marine economy,Gross earnings,Dollars,Thousands,LEED,2625624,P
+2024,Total marine economy,Gross earnings,Dollars,Thousands,LEED,2674078,P
+2007,Total marine economy,Mean earnings,Dollars,Actual,LEED,39634,F
+2008,Total marine economy,Mean earnings,Dollars,Actual,LEED,41355,R
+2009,Total marine economy,Mean earnings,Dollars,Actual,LEED,44769,F
+2010,Total marine economy,Mean earnings,Dollars,Actual,LEED,47784,R
+2011,Total marine economy,Mean earnings,Dollars,Actual,LEED,50135,F
+2012,Total marine economy,Mean earnings,Dollars,Actual,LEED,51467,F
+2013,Total marine economy,Mean earnings,Dollars,Actual,LEED,52670,R
+2014,Total marine economy,Mean earnings,Dollars,Actual,LEED,49349,F
+2015,Total marine economy,Mean earnings,Dollars,Actual,LEED,55703,F
+2016,Total marine economy,Mean earnings,Dollars,Actual,LEED,55933,F
+2017,Total marine economy,Mean earnings,Dollars,Actual,LEED,53237,F
+2018,Total marine economy,Mean earnings,Dollars,Actual,LEED,54727,R
+2019,Total marine economy,Mean earnings,Dollars,Actual,LEED,56241,F
+2020,Total marine economy,Mean earnings,Dollars,Actual,LEED,57197,R
+2021,Total marine economy,Mean earnings,Dollars,Actual,LEED,58783,F
+2022,Total marine economy,Mean earnings,Dollars,Actual,LEED,64181,R
+2023,Total marine economy,Mean earnings,Dollars,Actual,LEED,66912,P
+2024,Total marine economy,Mean earnings,Dollars,Actual,LEED,70513,P
+2007,Total marine economy,Wage and salary earners,Number,Actual,LEED,37356,F
+2008,Total marine economy,Wage and salary earners,Number,Actual,LEED,37239,R
+2009,Total marine economy,Wage and salary earners,Number,Actual,LEED,36570,F
+2010,Total marine economy,Wage and salary earners,Number,Actual,LEED,33813,R
+2011,Total marine economy,Wage and salary earners,Number,Actual,LEED,33657,F
+2012,Total marine economy,Wage and salary earners,Number,Actual,LEED,33891,F
+2013,Total marine economy,Wage and salary earners,Number,Actual,LEED,33021,R
+2014,Total marine economy,Wage and salary earners,Number,Actual,LEED,35070,F
+2015,Total marine economy,Wage and salary earners,Number,Actual,LEED,35115,F
+2016,Total marine economy,Wage and salary earners,Number,Actual,LEED,35751,F
+2017,Total marine economy,Wage and salary earners,Number,Actual,LEED,38076,F
+2018,Total marine economy,Wage and salary earners,Number,Actual,LEED,38880,R
+2019,Total marine economy,Wage and salary earners,Number,Actual,LEED,39867,F
+2020,Total marine economy,Wage and salary earners,Number,Actual,LEED,40593,R
+2021,Total marine economy,Wage and salary earners,Number,Actual,LEED,39528,F
+2022,Total marine economy,Wage and salary earners,Number,Actual,LEED,38652,R
+2023,Total marine economy,Wage and salary earners,Number,Actual,LEED,39240,P
+2024,Total marine economy,Wage and salary earners,Number,Actual,LEED,37923,P
